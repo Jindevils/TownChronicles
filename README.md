@@ -18,7 +18,7 @@
 
 ## What it is
 
-Your town lives on its own: Sims date, marry, move, change jobs, have kids and pass away while you are busy elsewhere. **Town Chronicles** records all of it with the in-game date and time and shows it in its own panel, styled after the Sims 3 interface and framed like your Sim's smartphone. It opens with a keyboard shortcut, without leaving the game, and also adds a few new things to do in town: a mayor and elections, rumors, a dating app, skill classes and the lottery.
+Your town lives on its own: Sims date, marry, move, change jobs, have kids and pass away while you are busy elsewhere. **Town Chronicles** records all of it with the in-game date and time and shows it in its own panel, styled after the Sims 3 interface and framed like your Sim's smartphone. It works with whatever moves your town: the game's own story progression (the "Story Progression" option in the game settings) or the NRaas StoryProgression mod. It opens with a keyboard shortcut, without leaving the game, and also adds a few new things to do in town: a mayor and elections, rumors, a dating app, skill classes and the lottery.
 
 ![Town news](docs/en/cidade.png)
 
@@ -119,7 +119,10 @@ Two parts, installed together:
 
 - The Sims 3, **Steam version 1.67** or **EA App version 1.69**. The same two files work on both.
 - A **32-bit** ASI loader for `TownChronicles.asi` (the game is 32-bit; a 64-bit loader is silently ignored).
-- Optional: NRaas StoryProgression. Town Chronicles works without it, picking up whatever changes in town; with StoryProgression the town simply moves more, so there is more to tell.
+- Story progression, either one:
+  - **EA's own story progression** (turn on "Story Progression" in the game options): enough for the town to date, marry, have kids, change jobs and move on its own.
+  - **NRaas StoryProgression** (optional mod): the town moves more and in more ways, so there is more to tell.
+  - With story progression off, the mod still records what happens to your household and to the Sims you interact with.
 
 ---
 

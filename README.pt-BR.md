@@ -18,7 +18,7 @@
 
 ## O que é
 
-A cidade vive sozinha: os sims namoram, casam, se mudam, trocam de emprego, têm filhos e morrem enquanto você está ocupado com outra família. O **Town Chronicles** registra tudo com a data e a hora do jogo e mostra num painel próprio, no visual da interface do The Sims 3 e com a moldura do celular do seu sim. Ele abre por um atalho de teclado, sem sair do jogo, e ainda traz coisas novas para fazer na cidade: prefeito e eleições, boatos, um aplicativo de namoro, aulas de habilidades e a loteria.
+A cidade vive sozinha: os sims namoram, casam, se mudam, trocam de emprego, têm filhos e morrem enquanto você está ocupado com outra família. O **Town Chronicles** registra tudo com a data e a hora do jogo e mostra num painel próprio, no visual da interface do The Sims 3 e com a moldura do celular do seu sim. Ele funciona com o que faz a sua cidade andar: a progressão da história do próprio jogo (a opção "Progressão da História" nas opções do jogo) ou o mod StoryProgression do NRaas. Abre por um atalho de teclado, sem sair do jogo, e ainda traz coisas novas para fazer na cidade: prefeito e eleições, boatos, um aplicativo de namoro, aulas de habilidades e a loteria.
 
 ![Novidades da cidade](docs/cidade.png)
 
@@ -119,7 +119,10 @@ Duas partes, instaladas juntas:
 
 - The Sims 3, **versão Steam 1.67** ou **versão EA App 1.69**. Os mesmos dois arquivos funcionam nas duas.
 - Um ASI loader de **32 bits** para o `TownChronicles.asi` (o jogo é de 32 bits; um loader de 64 bits é ignorado sem aviso).
-- Opcional: NRaas StoryProgression. O Town Chronicles funciona sem ele, registrando o que muda na cidade; com o StoryProgression a cidade se movimenta mais, e há mais para contar.
+- Progressão da história, qualquer uma das duas:
+  - **A progressão da história da EA** (ligue "Progressão da História" nas opções do jogo): já basta para a cidade namorar, casar, ter filhos, trocar de emprego e se mudar sozinha.
+  - **O StoryProgression do NRaas** (mod opcional): a cidade se movimenta mais e de mais jeitos, e há mais para contar.
+  - Com a progressão desligada, o mod continua registrando o que acontece com a sua família e com os sims com quem ela convive.
 
 ---
 
