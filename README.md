@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/logo_circulo.png" width="160" alt="Sim Tracker">
+  <img src="docs/logo_circulo.png" width="160" alt="Town Chronicles">
 </p>
 
-<h1 align="center">Sim Tracker</h1>
+<h1 align="center">Town Chronicles</h1>
 
 <p align="center">
   <b>A living diary of your town in The Sims 3.</b><br>
@@ -14,70 +14,92 @@
 </p>
 
 > **Status:** in development. The mod files are not available yet; this page shows what it does.
+> Formerly called **Sim Tracker**.
 
 ## What it is
 
-Your town lives on its own: Sims date, marry, move, change jobs, have kids and pass away while you are busy elsewhere. **Sim Tracker** records all of it with the in-game date and time and shows it in its own panel, styled after the Sims 3 interface, which opens with a keyboard shortcut without leaving the game.
+Your town lives on its own: Sims date, marry, move, change jobs, have kids and pass away while you are busy elsewhere. **Town Chronicles** records all of it with the in-game date and time and shows it in its own panel, styled after the Sims 3 interface and framed like your Sim's smartphone. It opens with a keyboard shortcut, without leaving the game, and also adds a few new things to do in town: a mayor and elections, rumors, a dating app, skill classes and the lottery.
 
-![Tracked Sims feed](docs/en/acompanhados.png)
+![Town news](docs/en/cidade.png)
 
 ## Features
 
-**Tracked Sims feed**
-- Pick which Sims to follow, from any household in town.
-- Every in-game hour the mod checks what changed and turns it into story cards: dating, engagements, weddings, breakups, pregnancies, births, adoptions, jobs, promotions, firings (with the reason), retirement, moving, travel, aging, deaths (with the cause), maxed skills, new traits, fulfilled lifetime wishes, best friends and enemies.
-- Related events are merged (the couple who got married, the baby's parents, the family that moved), and every event type has several phrasings so the feed never feels repetitive.
-- The open panel refreshes live when something happens, and the collapsed icon shows how many updates you haven't seen yet.
-- Filters by event type, time period and group, plus reminders such as "tell me when Agatha's family has a baby".
+**Town news**
+- Pick which Sims to follow, from any household in town, or follow a whole household.
+- Every in-game hour the mod checks what changed and turns it into story cards: dating, engagements, weddings, breakups, love triangles, pregnancies, births (including a baby outside the marriage), adoptions, jobs, promotions, firings (with the reason), retirement, moving, travel, aging, deaths (with the cause), maxed skills, skill challenges, new traits, fulfilled lifetime wishes, best friends and enemies.
+- Two columns side by side: your tracked Sims and the whole town. Related events are merged (the couple who got married, the baby's parents, the family that moved), and every event type has several phrasings so the feed never feels repetitive.
+- Filters by event type, period, life stage and group; reminders ("tell me when Agatha's family has a baby"); story missions you set for a Sim; heirs suggested when a tracked Sim dies.
+- The open panel refreshes live when something happens.
 
 **Town newspaper**
 
-A daily gazette with headlines about every resident: weddings, births, moves, new jobs, and weekly highlights (the richest family, the busiest Sim).
+A daily gazette with the headline of the day, the town's highlights and an obituaries section, written only from what really happened.
 
-![Town newspaper](docs/en/cidade.png)
+![Town newspaper](docs/en/jornal.png)
 
-**Sim profile**
-- Age and days until the next life stage, traits, lifetime wish, job or school, family, home, address, likes and zodiac sign.
-- **Secrets:** traits and likes stay hidden until your active household discovers them in game, so getting to know Sims is still part of the fun.
-- Full history (just the Sim, the whole household, or by generation), life milestones, family tree, relationships, notes and groups.
+**My family**
+- The household you are playing, with each Sim's profile: life stage, job, address, bio, traits, likes, zodiac sign and the people who matter to them.
+- **Secrets:** traits and likes stay hidden until your household discovers them in game.
+- A memory album (the big moments of the Sim and their family, with the game's moodlet frames), a diary you write yourself, love life, missions, a piggy bank with where the money went, a skill journal with the game's own skill challenges, and achievements.
 - Click an address or **Go to** and the game camera flies to the house or the Sim.
 
-![Sim profile](docs/en/ficha.png)
+![My family](docs/en/minha-familia.png)
 
-**My Sim & diary**
+**Residents**
 
-The household you are playing sits at the top, with a dated diary and moments you write yourself (with icons), stored in your save.
+A welcome sign with the town's numbers, the families as houses on a map, this week's top stories and Sims worth following. Search, filters, favorites and any resident's full profile and family tree.
 
-![Diary](docs/en/diario.png)
+![Residents](docs/en/moradores.png)
+
+**City Hall** 🏛️
+
+The town gets a mayor. Residents in the political career run for office with campaign promises; everyone votes based on friendships, traits and the promises; your family votes by phone, by mail or right in the panel.
+- Decrees and laws with real effects in game (taxes, weekend festival, curfew, baby bonus, minimum wage, clinic, fitness…), plus referendums.
+- Approval rating, petitions and impeachment, scandals, a city treasury, crises (strikes, potholes, a heatwave, a pile of garbage all over the park) and residents knocking on the mayor's door with requests.
+- If someone in your family becomes mayor, you sit at the desk: sign or veto laws, answer requests, handle crises, defend yourself from a petition.
+
+![City Hall](docs/en/prefeitura.png)
+![Campaign](docs/en/campanha.png)
+
+**Gossip & rumors**
+
+Spread a rumor (true or false) about someone in town and see whether it sticks, flops or blows up in your face. Pay to bury a scandal, get a phone call when someone spreads one about your family, and confront them. The game's own gossip shows up too.
+
+![Gossip](docs/en/fofocas.png)
 
 **Sinder** ❤️
 
-A dating app inside the panel: pick a single Sim, choose the traits and likes they're looking for, and swipe through compatible residents.
-- Like someone and the two Sims meet in game. Pass and they leave the search.
-- Profiles may **lie**: traits you haven't discovered yet show what the Sim *claims* to be, and sometimes it isn't true.
-- **Ask out:** the match calls your Sim and, if you accept, they head to a public venue in town together.
-- Your matches' love life shows up in the feed.
+A dating app inside the panel: pick a single Sim, choose the traits and likes they want, and swipe through compatible residents and visitors. Profiles may **lie** about traits you haven't discovered yet. Like someone and the two meet; ask them out and they call your Sim.
 
 ![Sinder](docs/en/sinder.png)
 
-**Compare two Sims**
+**Skill school**
 
-Side by side: their bond (with playful lines like "Bruno is the love of Agatha's life" or "Fabio is a thorn in Agatha's side"), what they have in common, traits, likes and a shared timeline.
+Every skill class in town on one board: book a class and your Sim goes to the building by themselves; repeat classes up to level 5, with a daily discount.
 
-![Compare](docs/en/comparar.png)
+![Skill school](docs/en/escola.png)
 
-**And more**
-- A quick peek window with the latest updates, opened by a second shortcut or from the collapsed icon.
-- Advanced search (life stage, gender, relationship status, traits, job, money).
-- Heirs: when a tracked Sim dies, the mod suggests who carries the story on.
-- Export a Sim's story as a short narrative.
-- Three themes (Sims 3, light and dark), adjustable text size and configurable shortcuts.
-- English and Portuguese, with language files anyone can translate.
+**Lottery**
+
+Buy lottery tickets for your family without going to the store (needs the Into the Future expansion), with the odds of each prize, past results and the town's winners. Residents play too.
+
+![Lottery](docs/en/loteria.png)
+
+**The phone**
+
+The panel folds into your Sim's smartphone, in the case they use. It stays tucked at the edge of the screen, slides up when you hover over it and buzzes with the headline when there is news. Inside it there is a quick version of every tab, plus the phone apps: call or text contacts, services, cameras, cases.
 
 <p align="center">
-  <img src="docs/en/janelinha.png" width="300" alt="Peek window">
-  <img src="docs/en/escuro.png" width="520" alt="Dark theme">
+  <img src="docs/en/celular.png" width="280" alt="Phone">
 </p>
+
+**And more**
+- Compare two Sims side by side.
+- Export a Sim's story as a short narrative.
+- New moodlets with the game's own icons, and the game's interface sounds.
+- Three looks (Sims 3, light and dark), adjustable size and configurable shortcuts.
+- Turn features you don't want (City Hall, rumors, phone calls, lottery, Sinder, school…) off in the settings.
+- English and Portuguese, with language files anyone can translate.
 
 ## How it works
 
@@ -85,19 +107,19 @@ Two parts, installed together:
 
 | File | Where | What it does |
 |---|---|---|
-| `SimTracker.package` | `Documents\Electronic Arts\The Sims 3\Mods\Packages\` | Script mod: reads the game data, records events and stores everything in your save. |
-| `SimTracker.asi` | `The Sims 3\Game\Bin\` (needs an ASI loader) | Watches the keyboard shortcuts and opens the panel in its own window over the game. |
+| `TownChronicles.package` | `Documents\Electronic Arts\The Sims 3\Mods\Packages\` | Script mod: reads the game data, records events, runs City Hall, rumors and the rest, and stores everything in your save. |
+| `TownChronicles.asi` | `The Sims 3\Game\Bin\` (needs a 32-bit ASI loader) | Watches the keyboard shortcuts and opens the panel in its own window over the game. |
 
-- Default shortcuts: **Ctrl+Shift+T** opens the panel and **Ctrl+Shift+N** opens the peek window (both can be changed in Settings).
-- Tracked Sims, history, notes, groups and diary live **in your save** and survive saving, quitting, traveling and moving to another town.
+- Default shortcuts: **Ctrl+Shift+T** opens the panel and **Ctrl+Shift+N** opens the phone (both can be changed in Settings).
+- Tracked Sims, history, notes, groups, diary and City Hall live **in your save** and survive saving, quitting, traveling and moving to another town.
 - Works with the base game; expansion content only shows up if you own that expansion.
 - Plays well with the NRaas suite (StoryProgression, MasterController, ErrorTrap and others).
 
 ## Requirements
 
-- The Sims 3, **Steam version 1.67** (the panel relies on features of that build; the EA App version is not supported yet).
-- An ASI loader for `SimTracker.asi`.
-- Optional: NRaas StoryProgression. Sim Tracker works without it, picking up whatever changes in town (the game's own story progression and your active household); with StoryProgression the town simply moves more, so there is more to tell.
+- The Sims 3, **Steam version 1.67** or **EA App version 1.69**. The same two files work on both.
+- A **32-bit** ASI loader for `TownChronicles.asi` (the game is 32-bit; a 64-bit loader is silently ignored).
+- Optional: NRaas StoryProgression. Town Chronicles works without it, picking up whatever changes in town; with StoryProgression the town simply moves more, so there is more to tell.
 
 ---
 

@@ -1,104 +1,126 @@
 <p align="center">
-  <img src="docs/logo_circulo.png" width="160" alt="Sim Tracker">
+  <img src="docs/logo_circulo.png" width="160" alt="Town Chronicles">
 </p>
 
-<h1 align="center">Sim Tracker</h1>
+<h1 align="center">Town Chronicles</h1>
 
 <p align="center">
-  <b>Um diário vivo da sua cidade em The Sims 3.</b><br>
-  Acompanhe os Sims que você escolher e veja tudo o que aconteceu com eles, mesmo quando você não está jogando com eles.
+  <b>Um diário vivo da sua cidade no The Sims 3.</b><br>
+  Acompanhe os sims que você escolher e veja tudo o que aconteceu com eles, mesmo enquanto joga com outra família.
 </p>
 
 <p align="center">
   🇺🇸 <a href="README.md">English</a> · 🇧🇷 <b>Português</b>
 </p>
 
-> **Status:** em desenvolvimento. Os arquivos do mod ainda não estão disponíveis aqui; esta página mostra o que ele faz.
+> **Situação:** em desenvolvimento. Os arquivos do mod ainda não estão disponíveis; esta página mostra o que ele faz.
+> Antes se chamava **Sim Tracker**.
 
-## Para que serve
+## O que é
 
-A cidade vive sozinha: Sims namoram, casam, se mudam, mudam de emprego, têm filhos e morrem sem você ver. O **Sim Tracker** registra tudo isso com data e hora do jogo e organiza num painel próprio, no estilo da interface do The Sims 3, que abre por um atalho de teclado sem sair do jogo.
+A cidade vive sozinha: os sims namoram, casam, se mudam, trocam de emprego, têm filhos e morrem enquanto você está ocupado com outra família. O **Town Chronicles** registra tudo com a data e a hora do jogo e mostra num painel próprio, no visual da interface do The Sims 3 e com a moldura do celular do seu sim. Ele abre por um atalho de teclado, sem sair do jogo, e ainda traz coisas novas para fazer na cidade: prefeito e eleições, boatos, um aplicativo de namoro, aulas de habilidades e a loteria.
 
-![Novidades dos Sims acompanhados](docs/acompanhados.png)
+![Novidades da cidade](docs/cidade.png)
 
 ## O que ele faz
 
-**Novidades dos acompanhados**
-- Você escolhe quais Sims acompanhar, de qualquer lar da cidade.
-- A cada hora do jogo o mod confere o que mudou e transforma em cartões: namoro, noivado, casamento, separação, gravidez, filhos, adoção, emprego, promoção, demissão (com o motivo), aposentadoria, mudança de casa, viagem, mudança de fase, morte (com a causa), habilidades dominadas, traços novos, desejo de vida realizado, melhores amigos e inimigos.
-- Acontecimentos do mesmo evento são juntados (o casal que casou, os pais do bebê, a família que se mudou), e cada tipo tem várias frases diferentes para o texto não ficar repetitivo.
-- O painel aberto se atualiza sozinho quando algo acontece, e o ícone recolhido mostra quantas novidades você ainda não viu.
-- Filtros por tipo de acontecimento, por período e por grupo, além de lembretes do tipo "me avise quando a família da Ágata tiver um bebê".
+**Novidades da cidade**
+- Escolha quais sims acompanhar, de qualquer família da cidade, ou acompanhe um lar inteiro.
+- A cada hora do jogo o mod confere o que mudou e transforma em cartões: namoros, noivados, casamentos, términos, triângulos amorosos, gravidez, nascimentos (inclusive filho fora do casamento), adoções, empregos, promoções, demissões (com o motivo), aposentadoria, mudanças, viagens, mudança de fase, mortes (com a causa), habilidades no máximo, desafios de habilidade, traços novos, desejos de vida cumpridos, melhores amigos e inimigos.
+- Duas colunas lado a lado: os seus acompanhados e a cidade inteira. Acontecimentos ligados viram um cartão só (o casal que casou, os pais do bebê, a família que se mudou), e cada tipo tem várias frases para o texto não ficar repetitivo.
+- Filtros por tipo, período, fase da vida e grupo; lembretes ("me avise quando a família da Ágata tiver um bebê"); missões de história para cada sim; herdeiros sugeridos quando um acompanhado morre.
+- O painel aberto se atualiza sozinho quando algo acontece.
 
 **Jornal da cidade**
 
-Uma "gazeta" com as manchetes do dia de todos os moradores: casamentos, nascimentos, mudanças, empregos novos, destaques da semana (a família mais rica, o Sim mais agitado).
+Uma gazeta diária com a manchete do dia, os destaques da cidade e um obituário, escrita só com o que aconteceu de verdade.
 
-![Jornal da cidade](docs/cidade.png)
+![Jornal da cidade](docs/jornal.png)
 
-**Ficha de cada Sim**
-- Idade e dias até a próxima fase, traços, desejo de vida, trabalho ou escola, família, lar, endereço, gostos e signo.
-- **Segredos:** traços e gostos só aparecem depois que a sua família ativa os descobre no jogo, para manter a graça de conhecer os Sims.
-- Histórico completo (só do Sim, do lar inteiro ou por geração), marcos da vida, árvore genealógica, relacionamentos, anotações e grupos.
-- Clique no endereço ou em **Ir até** e a câmera do jogo vai até a casa ou até o Sim.
+**Minha família**
+- A família que você está jogando, com a ficha de cada sim: fase da vida, trabalho, endereço, bio, traços, gostos, signo e as pessoas importantes.
+- **Segredos:** traços e gostos ficam escondidos até a sua família descobrir no jogo.
+- Álbum de memórias (os grandes momentos do sim e da família, com as molduras de humor do jogo), um diário que você mesmo escreve, vida amorosa, missões, cofrinho com para onde foi o dinheiro, diário de habilidades com os desafios do próprio jogo e conquistas.
+- Clique no endereço ou em **Ir até** e a câmera do jogo vai até a casa ou o sim.
 
-![Ficha do Sim](docs/ficha.png)
+![Minha família](docs/minha-familia.png)
 
-**Meu Sim e diário**
+**Moradores**
 
-A família que você está jogando fica no topo, com um diário de páginas datadas e momentos que você mesmo escreve (com ícones), guardados no save.
+Uma placa de boas-vindas com os números da cidade, as famílias como casas no mapa, as notícias da semana e sims que vale a pena acompanhar. Busca, filtros, favoritos e a ficha completa e a árvore da família de qualquer morador.
 
-![Diário](docs/diario.png)
+![Moradores](docs/moradores.png)
+
+**Prefeitura** 🏛️
+
+A cidade ganha um prefeito. Moradores da carreira política se candidatam com promessas de campanha; todos votam pela amizade, pelos traços e pelas promessas; a sua família vota pelo telefone, pelo correio ou no próprio painel.
+- Decretos e leis com efeito de verdade no jogo (impostos, festival no fim de semana, toque de recolher, auxílio-bebê, salário mínimo, posto de saúde, academia…) e plebiscitos.
+- Aprovação, abaixo-assinado e impeachment, escândalos, cofre da prefeitura, crises (greve, buracos, onda de calor, lixo espalhado pelo parque) e moradores batendo na porta do prefeito com pedidos.
+- Se alguém da sua família for eleito, você senta na cadeira: sanciona ou veta leis, responde aos pedidos, resolve as crises e se defende de um abaixo-assinado.
+
+![Prefeitura](docs/prefeitura.png)
+![Campanha](docs/campanha.png)
+
+**Fofocas e boatos**
+
+Espalhe um boato (verdadeiro ou falso) sobre alguém da cidade e veja se pega, se ninguém acredita ou se o tiro sai pela culatra. Pague para abafar um escândalo, receba uma ligação quando alguém espalhar um boato sobre a sua família e vá tirar satisfação. As fofocas do próprio jogo também aparecem.
+
+![Fofocas](docs/fofocas.png)
 
 **Sinder** ❤️
 
-Um "aplicativo de namoro" dentro do painel: escolha um Sim solteiro, marque os traços e gostos que ele procura e passe pelos cartões dos moradores compatíveis.
-- Dê like e os dois passam a se conhecer no jogo. Dê X e o Sim sai da busca.
-- Os perfis podem **mentir**: traços ainda não descobertos aparecem como o Sim *diz* ser, e às vezes não é verdade.
-- **Chamar para sair:** o pretendente liga para o seu Sim e, se você aceitar, os dois vão juntos a um lugar público da cidade.
-- As novidades amorosas dos pretendentes aparecem no painel.
+Um aplicativo de namoro dentro do painel: escolha um sim solteiro, os traços e gostos que ele procura e veja os moradores e visitantes compatíveis. Os perfis podem **mentir** sobre traços que você ainda não descobriu. Dê like e os dois se conhecem; chame para sair e o pretendente liga para o seu sim.
 
 ![Sinder](docs/sinder.png)
 
-**Comparar dois Sims**
+**Escola de habilidades**
 
-Lado a lado: o laço entre eles (com frases como "Bruno é o amor da vida de Ágata" ou "Fábio é uma pedra no sapato de Ágata"), o que têm em comum, traços, gostos e a linha do tempo a dois.
+Todas as aulas de habilidade da cidade num quadro só: matricule e o sim vai sozinho até o prédio; dá para repetir a aula até o nível 5, com desconto na aula do dia.
 
-![Comparar](docs/comparar.png)
+![Escola de habilidades](docs/escola.png)
 
-**E mais**
-- Janelinha rápida de novidades, aberta por um segundo atalho ou pelo ícone recolhido.
-- Busca avançada (fase, sexo, situação amorosa, traços, trabalho, dinheiro).
-- Herdeiros: quando um acompanhado morre, o mod sugere quem continua a história.
-- Exportar a história de um Sim como um resumo em texto corrido.
-- Três visuais (The Sims 3, claro e escuro), tamanho de letra ajustável e atalhos configuráveis.
-- Em português e inglês, com arquivos de idioma que qualquer pessoa pode traduzir.
+**Loteria**
+
+Compre bilhetes para a família sem ir ao mercado (precisa da expansão No Futuro), com a chance de cada prêmio, os resultados e o mural dos ganhadores. Os moradores também jogam.
+
+![Loteria](docs/loteria.png)
+
+**O celular**
+
+O painel vira o smartphone do seu sim, na capa que ele usa. Ele fica guardado na beira da tela, sobe quando o mouse passa por cima e vibra com a manchete quando chega novidade. Dentro dele há uma versão rápida de cada aba e os aplicativos do celular: ligar ou mandar mensagem para os contatos, serviços, câmera, capas.
 
 <p align="center">
-  <img src="docs/janelinha.png" width="300" alt="Janelinha">
-  <img src="docs/escuro.png" width="520" alt="Visual escuro">
+  <img src="docs/celular.png" width="280" alt="Celular">
 </p>
+
+**E mais**
+- Comparar dois sims lado a lado.
+- Exportar a história de um sim como um texto curto.
+- Humores novos com os ícones do próprio jogo, e os sons da interface do jogo.
+- Três visuais (The Sims 3, claro e escuro), tamanho ajustável e atalhos configuráveis.
+- Desligue nas configurações o que não quiser (Prefeitura, boatos, ligações, loteria, Sinder, escola…).
+- Inglês e português, com arquivos de idioma que qualquer um pode traduzir.
 
 ## Como funciona
 
-São duas partes, instaladas juntas:
+Duas partes, instaladas juntas:
 
 | Arquivo | Onde | O que faz |
 |---|---|---|
-| `SimTracker.package` | `Documentos\Electronic Arts\The Sims 3\Mods\Packages\` | Mod de script: lê os dados do jogo, registra os acontecimentos e guarda tudo no save. |
-| `SimTracker.asi` | `The Sims 3\Game\Bin\` (precisa de um carregador de ASI) | Vigia os atalhos de teclado e abre o painel, que roda numa janela própria por cima do jogo. |
+| `TownChronicles.package` | `Documentos\Electronic Arts\The Sims 3\Mods\Packages\` | Mod de script: lê os dados do jogo, registra os acontecimentos, cuida da Prefeitura, dos boatos e do resto, e guarda tudo no save. |
+| `TownChronicles.asi` | `The Sims 3\Game\Bin\` (precisa de um ASI loader de 32 bits) | Vigia os atalhos de teclado e abre o painel numa janela própria por cima do jogo. |
 
-- Atalhos padrão: **Ctrl+Shift+T** abre o painel e **Ctrl+Shift+N** abre a janelinha (dá para trocar nas Configurações).
-- Os Sims acompanhados, o histórico, as anotações, os grupos e o diário ficam **no save** e sobrevivem a salvar, sair, viajar e mudar de cidade.
-- Funciona com o jogo base; conteúdo de expansões só aparece se você tiver a expansão.
-- Convive com a suíte NRaas (StoryProgression, MasterController, ErrorTrap e outros).
+- Atalhos padrão: **Ctrl+Shift+T** abre o painel e **Ctrl+Shift+N** abre o celular (os dois podem ser trocados nas Configurações).
+- Sims acompanhados, histórico, anotações, grupos, diário e Prefeitura ficam **no seu save** e sobrevivem a salvar, sair, viajar e mudar de cidade.
+- Funciona com o jogo base; o que é de expansão só aparece se você tiver a expansão.
+- Convive bem com a suíte NRaas (StoryProgression, MasterController, ErrorTrap e outros).
 
 ## Requisitos
 
-- The Sims 3 na versão **Steam 1.67** (o painel usa recursos específicos dessa versão; a versão da EA App ainda não é suportada).
-- Um carregador de ASI para o `SimTracker.asi`.
-- Opcional: NRaas StoryProgression. O Sim Tracker funciona sem ele e registra o que mudar na cidade (a progressão de história do próprio jogo e a sua família ativa); com o StoryProgression a cidade só se mexe mais, e há mais o que contar.
+- The Sims 3, **versão Steam 1.67** ou **versão EA App 1.69**. Os mesmos dois arquivos funcionam nas duas.
+- Um ASI loader de **32 bits** para o `TownChronicles.asi` (o jogo é de 32 bits; um loader de 64 bits é ignorado sem aviso).
+- Opcional: NRaas StoryProgression. O Town Chronicles funciona sem ele, registrando o que muda na cidade; com o StoryProgression a cidade se movimenta mais, e há mais para contar.
 
 ---
 
-<sub>As capturas usam os dados de exemplo da prévia do painel. The Sims 3 é marca registrada da Electronic Arts; este é um mod não oficial, feito por fã.</sub>
+<sub>As imagens usam dados de exemplo da prévia do painel. The Sims 3 é marca registrada da Electronic Arts; este é um mod não oficial, feito por fã.</sub>
