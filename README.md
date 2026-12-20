@@ -118,11 +118,41 @@ Two parts, installed together:
 ## Requirements
 
 - The Sims 3, **Steam version 1.67** or **EA App version 1.69**. The same two files work on both.
-- A **32-bit** ASI loader for `TownChronicles.asi` (the game is 32-bit; a 64-bit loader is silently ignored).
+- A **32-bit** ASI loader for `TownChronicles.asi` (see below).
 - Story progression, either one:
   - **EA's own story progression** (turn on "Story Progression" in the game options): enough for the town to date, marry, have kids, change jobs and move on its own.
   - **NRaas StoryProgression** (optional mod): the town moves more and in more ways, so there is more to tell.
   - With story progression off, the mod still records what happens to your household and to the Sims you interact with.
+
+## Installing the ASI loader
+
+`.asi` files are not read by the game itself: they need a small helper DLL in the game folder, the **ASI loader**. Use **Ultimate ASI Loader** by ThirteenAG.
+
+1. Download it from the official page: https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases. Take the **32-bit (Win32)** file, `Ultimate-ASI-Loader.zip`, **not** the one marked x64. The game is 32-bit, and a 64-bit loader is ignored without any warning.
+2. Unzip it. Inside there is a `dinput8.dll`. Rename it to **`wininet.dll`** (this is the name tested with this mod, on Steam and on EA App).
+3. Put `wininet.dll` and `TownChronicles.asi` in the game's `Game\Bin` folder:
+   - Steam: `...\steamapps\common\The Sims 3\Game\Bin`
+   - EA App: `<your install folder>\The Sims 3\Game\Bin`
+4. Start the game.
+
+- **Already use other `.asi` mods** (Sims 3 Performance, ts3native, Apex Radiance, BadgeTracker...)? Then you already have a loader: just drop the `.asi` next to it. Use only **one** loader.
+- To check a loader you already have: right-click the DLL → Properties → Details. The product name should say `Ultimate-ASI-Loader-Win32`.
+- If `Game\Bin` already has a `d3d9.dll` from another program (for example NVIDIA RTX Remix), don't name the loader `d3d9.dll`; `wininet.dll` avoids that clash.
+
+## Installing the mod
+
+1. Close the game.
+2. Make sure your Mods folder is set up for script mods (`Resource.cfg` in `Documents\Electronic Arts\The Sims 3\Mods`).
+3. Put `TownChronicles.package` in `Documents\Electronic Arts\The Sims 3\Mods\Packages` (any subfolder works). Keep only **one** copy.
+4. Put `TownChronicles.asi` in `Game\Bin`, next to the ASI loader.
+5. **Always install the two files together.** On the EA App version, the `.package` without its `.asi` can close the game when a save loads.
+6. Load a save and press **Ctrl+Shift+T**.
+
+To uninstall: close the game and delete the `.package` and the `.asi`. Your save keeps working.
+
+## Also by the same author
+
+[TS3Notifications](https://github.com/Jindevils/TS3Notifications): a notification drawer that keeps every notification of your game in one list. Independent from Town Chronicles; use one, the other or both.
 
 ---
 
