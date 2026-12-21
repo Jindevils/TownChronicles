@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/logo_circulo.png" width="160" alt="Town Chronicles">
+  <img src="docs/logo_circulo.png" width="160" alt="Town Stories">
 </p>
 
-<h1 align="center">Town Chronicles</h1>
+<h1 align="center">Town Stories</h1>
 
 <p align="center">
   <b>Um diário vivo da sua cidade no The Sims 3.</b><br>
@@ -13,12 +13,12 @@
   🇺🇸 <a href="README.md">English</a> · 🇧🇷 <b>Português</b>
 </p>
 
-> **Situação:** em desenvolvimento. Os arquivos do mod ainda não estão disponíveis; esta página mostra o que ele faz.
-> Antes se chamava **Sim Tracker**.
+> **Baixar:** [versão mais nova](https://github.com/Jindevils/TownChronicles/releases/latest) (0.38.1): o launcher, ou os dois arquivos para instalar à mão.
+> Antes se chamava **Town Chronicles** e, antes disso, **Sim Tracker**.
 
 ## O que é
 
-A cidade vive sozinha: os sims namoram, casam, se mudam, trocam de emprego, têm filhos e morrem enquanto você está ocupado com outra família. O **Town Chronicles** registra tudo com a data e a hora do jogo e mostra num painel próprio, no visual da interface do The Sims 3 e com a moldura do celular do seu sim. Ele funciona com o que faz a sua cidade andar: a progressão da história do próprio jogo (a opção "Progressão da História" nas opções do jogo) ou o mod StoryProgression do NRaas. Abre por um atalho de teclado, sem sair do jogo, e ainda traz coisas novas para fazer na cidade: prefeito e eleições, boatos, um aplicativo de namoro, aulas de habilidades e a loteria.
+A cidade vive sozinha: os sims namoram, casam, se mudam, trocam de emprego, têm filhos e morrem enquanto você está ocupado com outra família. O **Town Stories** registra tudo com a data e a hora do jogo e mostra num painel próprio, no visual da interface do The Sims 3 e com a moldura do celular do seu sim. Ele funciona com o que faz a sua cidade andar: a progressão da história do próprio jogo (a opção "Progressão da História" nas opções do jogo) ou o mod StoryProgression do NRaas. Abre por um atalho de teclado, sem sair do jogo, e ainda traz coisas novas para fazer na cidade: prefeito e eleições, boatos, um aplicativo de namoro, aulas de habilidades e a loteria.
 
 ![Novidades da cidade](docs/cidade.png)
 
@@ -93,6 +93,10 @@ O painel vira o smartphone do seu sim, na capa que ele usa. Ele fica guardado na
   <img src="docs/celular.png" width="280" alt="Celular">
 </p>
 
+**A barra no alto da tela**
+
+Uma barra pequena no alto da tela do jogo, com uma bolinha para cada aba. Clique numa delas e a versão rápida da aba abre logo embaixo, sem abrir a janela do painel; o logo abre o painel completo. Pode ficar completa, só com o logo e o número de novidades, ou desligada, e o celular pode ficar escondido se você preferir só a barra.
+
 **E mais**
 - Comparar dois sims lado a lado.
 - Exportar a história de um sim como um texto curto.
@@ -107,8 +111,8 @@ Duas partes, instaladas juntas:
 
 | Arquivo | Onde | O que faz |
 |---|---|---|
-| `TownChronicles.package` | `Documentos\Electronic Arts\The Sims 3\Mods\Packages\` | Mod de script: lê os dados do jogo, registra os acontecimentos, cuida da Prefeitura, dos boatos e do resto, e guarda tudo no save. |
-| `TownChronicles.asi` | `The Sims 3\Game\Bin\` (precisa de um ASI loader de 32 bits) | Vigia os atalhos de teclado e abre o painel numa janela própria por cima do jogo. |
+| `TownStories.package` | `Documentos\Electronic Arts\The Sims 3\Mods\Packages\` | Mod de script: lê os dados do jogo, registra os acontecimentos, cuida da Prefeitura, dos boatos e do resto, e guarda tudo no save. |
+| `TownStories.asi` | `The Sims 3\Game\Bin\` (precisa de um ASI loader de 32 bits) | Vigia os atalhos de teclado e abre o painel numa janela própria por cima do jogo. |
 
 - Atalhos padrão: **Ctrl+Shift+T** abre o painel e **Ctrl+Shift+N** abre o celular (os dois podem ser trocados nas Configurações).
 - Sims acompanhados, histórico, anotações, grupos, diário e Prefeitura ficam **no seu save** e sobrevivem a salvar, sair, viajar e mudar de cidade.
@@ -118,11 +122,26 @@ Duas partes, instaladas juntas:
 ## Requisitos
 
 - The Sims 3, **versão Steam 1.67** ou **versão EA App 1.69**. Os mesmos dois arquivos funcionam nas duas.
-- Um carregador de ASI de **32 bits** para o `TownChronicles.asi` (veja abaixo).
+- Um carregador de ASI de **32 bits** para o `TownStories.asi` (veja abaixo).
 - Progressão da história, qualquer uma das duas:
   - **A progressão da história da EA** (ligue "Progressão da História" nas opções do jogo): já basta para a cidade namorar, casar, ter filhos, trocar de emprego e se mudar sozinha.
   - **O StoryProgression do NRaas** (mod opcional): a cidade se movimenta mais e de mais jeitos, e há mais para contar.
   - Com a progressão desligada, o mod continua registrando o que acontece com a sua família e com os sims com quem ela convive.
+
+## Instalando com o launcher (o jeito mais fácil)
+
+![Launcher](docs/launcher.png)
+
+1. Baixe o `TownStoriesLauncher.exe` na [versão mais nova](https://github.com/Jindevils/TownChronicles/releases/latest).
+2. Feche o jogo e abra o launcher. Ele acha o jogo sozinho (Steam 1.67 e EA App 1.69; se você tem os dois, instala nos dois de uma vez) e confere a versão, o carregador de ASI e cópias antigas do mod.
+3. Clique em **Instalar**. As atualizações usam o mesmo botão.
+
+- Antes de trocar qualquer coisa ele guarda uma cópia dos arquivos atuais e confere cada arquivo baixado (SHA-256); se algo falhar, volta tudo como estava. Em **Opções** há "voltar à versão anterior" e "desinstalar". Seus saves nunca são tocados.
+- Cópias antigas (`TownChronicles.*`, `SimTracker.*`) vão para a cópia de segurança e saem, para o mod nunca carregar duas vezes.
+- A aba **Expansões** mostra quais das suas expansões trazem algo para o mod.
+- Ele só baixa os arquivos do mod desta página (e as logos das expansões do site da EA); nada do seu computador é enviado.
+- O launcher é novo e ainda não tem assinatura digital, então o SmartScreen do Windows ou o antivírus podem avisar. Você também pode instalar à mão (abaixo).
+- O carregador de ASI de 32 bits continua necessário (próxima seção); o launcher avisa se faltar.
 
 ## Instalando o carregador de ASI
 
@@ -130,7 +149,7 @@ O jogo não lê arquivos `.asi` sozinho: precisa de uma DLL pequena na pasta do 
 
 1. Baixe na página oficial: https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases. Pegue o arquivo de **32 bits (Win32)**, `Ultimate-ASI-Loader.zip`, e **não** o marcado como x64. O jogo é de 32 bits, e um carregador de 64 bits é ignorado sem nenhum aviso.
 2. Descompacte. Dentro há um `dinput8.dll`. Troque o nome para **`wininet.dll`** (é o nome testado com este mod, na Steam e na EA App).
-3. Coloque o `wininet.dll` e o `TownChronicles.asi` na pasta `Game\Bin` do jogo:
+3. Coloque o `wininet.dll` e o `TownStories.asi` na pasta `Game\Bin` do jogo:
    - Steam: `...\steamapps\common\The Sims 3\Game\Bin`
    - EA App: `<sua pasta de instalação>\The Sims 3\Game\Bin`
 4. Abra o jogo.
@@ -139,12 +158,14 @@ O jogo não lê arquivos `.asi` sozinho: precisa de uma DLL pequena na pasta do 
 - Para conferir um carregador que você já tem: botão direito na DLL → Propriedades → Detalhes. O nome do produto deve dizer `Ultimate-ASI-Loader-Win32`.
 - Se a `Game\Bin` já tem um `d3d9.dll` de outro programa (por exemplo o NVIDIA RTX Remix), não dê ao carregador o nome `d3d9.dll`; `wininet.dll` evita esse choque.
 
-## Instalando o mod
+## Instalando o mod à mão
+
+Baixe o `TownStories.package` e o `TownStories.asi` na [versão mais nova](https://github.com/Jindevils/TownChronicles/releases/latest).
 
 1. Feche o jogo.
 2. Confira se a pasta Mods está preparada para mods de script (`Resource.cfg` em `Documentos\Electronic Arts\The Sims 3\Mods`).
-3. Coloque o `TownChronicles.package` em `Documentos\Electronic Arts\The Sims 3\Mods\Packages` (pode ser em qualquer subpasta). Deixe só **uma** cópia.
-4. Coloque o `TownChronicles.asi` em `Game\Bin`, ao lado do carregador de ASI.
+3. Coloque o `TownStories.package` em `Documentos\Electronic Arts\The Sims 3\Mods\Packages` (pode ser em qualquer subpasta). Deixe só **uma** cópia e apague arquivos antigos `TownChronicles.package` / `SimTracker.package`.
+4. Coloque o `TownStories.asi` em `Game\Bin`, ao lado do carregador de ASI, e apague um `TownChronicles.asi` ou `SimTracker.asi` antigo que estiver lá. Se você tem o jogo na Steam e na EA App, coloque nas duas pastas `Game\Bin`.
 5. **Instale sempre os dois arquivos juntos.** Na versão EA App, o `.package` sem o `.asi` pode fechar o jogo ao carregar o save.
 6. Carregue um save e aperte **Ctrl+Shift+T**.
 
@@ -152,7 +173,7 @@ Para remover: feche o jogo e apague o `.package` e o `.asi`. O save continua fun
 
 ## Do mesmo autor
 
-[TS3Notifications](https://github.com/Jindevils/TS3Notifications): uma gaveta que guarda todos os avisos do jogo numa lista só. Independente do Town Chronicles; use um, o outro ou os dois.
+[TS3Notifications](https://github.com/Jindevils/TS3Notifications): uma gaveta que guarda todos os avisos do jogo numa lista só. Independente do Town Stories; use um, o outro ou os dois.
 
 ---
 
