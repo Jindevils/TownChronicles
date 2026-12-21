@@ -130,7 +130,7 @@ Two parts, installed together:
 
 ## Installing with the launcher (easiest)
 
-![Launcher](docs/launcher.png)
+![Launcher](docs/en/launcher.png)
 
 1. Download `TownStoriesLauncher.exe` from the [latest release](https://github.com/Jindevils/TownChronicles/releases/latest).
 2. Close the game and open the launcher. It finds the game by itself (Steam 1.67 and EA App 1.69; if you have both, it installs on both at once) and checks the version, the ASI loader and old copies of the mod.
